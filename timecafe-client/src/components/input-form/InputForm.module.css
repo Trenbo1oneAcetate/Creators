@@ -1,0 +1,31 @@
+.input_wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+}
+
+.input_label {
+  font-weight: 300;
+  font-size: 15px;
+  line-height: 139%;
+  text-align: center;
+  color: #fff;
+}
+
+.input {
+  border: 1px solid rgba(59, 130, 246, 0.5);
+  width: 100%;
+  border-radius: 4px;
+  background: none;
+  background: #121212;
+  min-height: 36px;
+  font-size: 15px;
+  outline: none;
+  color: #fff;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+}

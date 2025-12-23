@@ -1,0 +1,45 @@
+.card {
+  display: flex;
+  border-radius: 50px;
+  overflow: hidden;
+  flex-direction: column;
+  max-width: 482px;
+  background: #151c29;
+}
+
+.card_top {
+  border-radius: 50px;
+  height: 284px;
+  object-fit: cover;
+  overflow: hidden;
+  position: relative;
+}
+
+.card_bottom {
+  padding: 28px 28px 36px;
+}
+
+.card_title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  color: #fff;
+  position: absolute;
+  z-index: 10;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: max-content;
+}
+
+.card_subtitle {
+  font-weight: 300;
+  font-size: 18px;
+  color: #fff;
+}
+
+.card_btn {
+  margin-top: 48px;
+  display: flex;
+  justify-content: center;
+}

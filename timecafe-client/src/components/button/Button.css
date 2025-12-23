@@ -1,0 +1,36 @@
+.button {
+  font-weight: 400;
+  color: #fff;
+
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.button-transparent {
+  border: 1px solid #3b82f6;
+}
+
+.button-solid {
+  background: #3b82f6;
+}
+
+.button-size-16 {
+  font-size: 16px;
+  padding: 10px 40px;
+  border-radius: 19px;
+}
+
+.button-size-22 {
+  font-size: 22px;
+  padding: 18px 34px;
+  border-radius: 40px;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+  color: #cbd5e1;
+  background: #94a3b8;
+  border-color: #94a3b8;
+}

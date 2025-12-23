@@ -1,0 +1,131 @@
+.page {
+  display: flex;
+  justify-content: center;
+  background: #111827;
+  align-items: center;
+  padding: 120px 0;
+  min-height: 100vh;
+}
+
+.title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  color: #fff;
+}
+
+.subtitle {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 123%;
+  letter-spacing: 0.02em;
+  color: #fff;
+  max-width: 900px;
+}
+
+.price {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 123%;
+  letter-spacing: 0.02em;
+  color: #fff;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.services {
+  margin-top: 70px;
+}
+
+.services_title {
+  font-weight: 500;
+  font-size: 24px;
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+}
+
+.services_list {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+
+.services_item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.services_item_name {
+  font-weight: 400;
+  font-size: 18px;
+  color: #fff;
+}
+
+.services_item_btn {
+  background: none;
+  border: none;
+  padding: 17px;
+  font-weight: 400;
+  font-size: 14px;
+  color: #fff;
+  border-radius: 21px;
+  border: 1px solid #9333ea;
+  cursor: pointer;
+}
+
+.services_item_btn_selected {
+  background-color: #9333ea;
+}
+
+.schedule {
+  display: flex;
+  justify-content: space-between;
+}
+
+.schedule_time {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: 350px;
+}
+
+.schedule_time_item {
+  font-weight: 400;
+  font-size: 18px;
+  color: #000;
+  padding: 8px 23px;
+  background: #d9d9d9;
+  height: 37px;
+  border-radius: 36px;
+  cursor: pointer;
+  border: none;
+  button {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+.schedule_time_selected {
+  background: green;
+  color: #fff;
+  font-weight: 600;
+}
+
+.schedule_time_busy {
+  border: 2px solid red;
+}
+
+.submit {
+  margin-top: 20px;
+  button {
+    width: 100%;
+  }
+}

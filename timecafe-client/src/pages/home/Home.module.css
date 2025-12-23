@@ -1,0 +1,108 @@
+.container {
+  margin: 0 auto;
+  max-width: 1180px;
+}
+
+.promo {
+  background: url("../../assets/home-promo.png") center / cover no-repeat;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.promo_main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.promo_title {
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-size: 100px;
+  letter-spacing: -0.05em;
+  color: #fff;
+}
+
+.promo_subtitle {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 139%;
+  text-align: center;
+  color: #fff;
+  margin-top: 13px;
+}
+
+.promo_btn {
+  margin-top: 78px;
+}
+
+.about_us {
+  background: #17202e;
+  padding: 185px 0;
+}
+
+.about_us_main {
+  display: flex;
+  gap: 88px;
+}
+
+.about_us_picture {
+  border-radius: 24px;
+  width: 616px;
+  height: 404px;
+  object-fit: cover;
+  box-shadow: 0 0 15px 0 rgba(59, 130, 246, 0.4),
+    0 0 15px 0 rgba(59, 130, 246, 0.4);
+}
+
+.about_us_title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 40px;
+  letter-spacing: -0.05em;
+  color: #fff;
+}
+
+.about_us_subtitle {
+  font-family: "Roboto", sans-serif;
+  margin-top: 31px;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 165%;
+  color: #fff;
+  opacity: 0.6;
+}
+
+.about_us_mini_cards {
+  display: flex;
+  margin-top: 40px;
+  gap: 14px;
+  div {
+    flex: 1;
+  }
+}
+
+.rooms {
+  padding: 125px 0;
+  background: #111827;
+}
+
+.rooms_title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 40px;
+  color: #fff;
+  text-align: center;
+}
+
+.rooms_cards {
+  margin-top: 125px;
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 125px;
+  justify-content: space-between;
+}

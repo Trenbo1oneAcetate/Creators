@@ -1,0 +1,87 @@
+.page {
+  background: #111827;
+  padding: 120px 0;
+  min-height: 100vh;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 1180px;
+}
+
+.main {
+  display: flex;
+  gap: 100px;
+}
+
+.page_account {
+  padding: 100px;
+  width: 324px;
+  height: 303px;
+  background: #cfcfcf;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  align-items: center;
+}
+.page_username {
+  font-weight: 400;
+  font-size: 20px;
+  color: #000;
+}
+
+.booking_table_container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  border-radius: 20px;
+  flex: 1;
+}
+
+.booking_table_title {
+  margin-bottom: 16px;
+}
+
+.booking_table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.booking_table th,
+.booking_table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.booking_table th {
+  background-color: #3b82f6;
+  color: #fff;
+  font-weight: 600;
+}
+
+.booking_table tr:last-child td {
+  border-bottom: none;
+}
+
+.status {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.status-confirmed {
+  background-color: #10b981;
+  color: #fff;
+}
+
+.status-pending {
+  background-color: #f59e0b;
+  color: #fff;
+}

@@ -1,0 +1,12 @@
+init windows: 
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+
+seeds: 
+python -m db.seed
+
+db:
+flask db migrate -m "сообщении о миграции" - Создать новую миграцию
+flask db upgrade - выполнит SQL и обновит твою БД.
+flask db downgrade - откатиться миграцию назад

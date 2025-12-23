@@ -1,0 +1,13 @@
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Roboto", "Montserrat", sans-serif;
+  width: 100vw;
+  overflow-x: hidden;
+  height: 100%;
+}
+.root {
+  height: 100%;
+}

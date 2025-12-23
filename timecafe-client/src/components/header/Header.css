@@ -1,0 +1,35 @@
+.header {
+  max-width: 1180px;
+  width: 100%;
+  position: absolute;
+  top: 34px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__logo {
+  font-weight: 500;
+  font-size: 20px;
+  letter-spacing: -0.05em;
+  color: #fff;
+  text-decoration: none;
+}
+
+.header__nav-list {
+  display: flex;
+  justify-content: space-between;
+  max-width: 505px;
+  width: 100vw;
+}
+
+.header__nav-item {
+  a {
+    font-weight: 400;
+    font-size: 16px;
+    color: #fff;
+    text-decoration: none;
+  }
+}
